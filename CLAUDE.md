@@ -12,6 +12,24 @@ sert d'hébergement d'images pour Buffer. Il est indépendant du site fixytes.fr
 - Jamais de numéro de téléphone sur les visuels : on renvoie vers fixytes.fr.
 - Vouvoiement, phrases courtes (clientèle souvent âgée).
 
+## Règles de Romain (obligatoires)
+- **Jamais de photo perso ni de photo client** dans les publications : uniquement des visuels créés ici.
+  Les vraies photos, sondages et interactions sont réservés aux stories, que Romain gère lui-même.
+- **Alterner fond foncé et fond clair** d'une publication à l'autre, dans l'ordre de publication réel
+  (regarder la dernière publication programmée dans Buffer pour savoir par quel fond commencer).
+- **Pas de numéro (N°…) sur les astuces.**
+- **Trouver soi-même les sujets** : vrai/faux, astuces, urgences/alertes, attention, coup de pouce,
+  « ce qu'il ne faut pas oublier », PC lent, transfert de données, imprimante, impôts/ameli/banque/
+  France Travail, contrôle parental, Wi-Fi/box, mots de passe, sauvegarde, objets connectés…
+  Coller à la saison (voir les idées Buffer « [Mois] … » et la saisonnalité Google Trends :
+  impôts mi-mars → début juin, imprimante septembre, PC lent janvier-février et automne,
+  transfert fin août et après Noël, arnaques toute l'année).
+- **Chaque nouveau visuel est ajouté à l'artefact** « Fixytes — Templates Instagram & Facebook »
+  (https://claude.ai/artifact/NYidgFgFVdNjTRF7PiyAVp) : une planche par visuel, dans une section
+  « Publications AAAA-MM ». Si l'outil Artifact n'est pas disponible, le signaler à Romain.
+- 3 publications par semaine (mardi 19 h, jeudi 12 h 30, dimanche 18 h). Buffer gratuit : 10 posts
+  maximum en file par compte, d'où une préparation par quinzaine.
+
 ## Mises en page (`render.py`)
 | mise_en_page | champs | usage |
 |---|---|---|
@@ -21,15 +39,17 @@ sert d'hébergement d'images pour Buffer. Il est indépendant du site fixytes.fr
 | `liste` | tag, titre, points[], note? | signes, services, checklist |
 | `chiffre` | tag, chiffre, titre, texte | mot ou chiffre géant qui accroche |
 | `vrai_faux` | tag, idee, verdict?, reponse | idée reçue |
-| `citation` | tag, titre, texte | offre, message de saison |
+| `citation` | tag, titre, texte | message de saison, phrase forte |
+| `bon` | tag, titre, offre, montant, validite, etiquette?, sous_montant? | offre, bon cadeau |
 
 Options : `theme` = `clair` (défaut) ou `fonce` ; `format` = `story` pour 1080×1920 ;
 `taille_titre`, `haut_liste`, `haut_colonnes`, `haut_texte`, `haut_reponse` pour ajuster.
 Varier les mises en page et alterner clair/foncé d'un post à l'autre.
-La série d'astuces numérotées continue (N°16 = janvier 2027) : reprendre le dernier numéro utilisé.
+Ne jamais renseigner `numero` (règle : pas de N° sur les astuces).
 
-## Procédure mensuelle
-1. `posts/AAAA-MM/spec.json` : un visuel par post du mois.
+## Procédure (deux fois par mois)
+1. `posts/AAAA-MM/spec.json` : un visuel par publication (ids uniques, ne jamais réutiliser un nom de fichier
+   déjà publié : Buffer et les navigateurs gardent l'ancienne image en cache).
 2. `python3 kit/render.py posts/AAAA-MM/spec.json posts/AAAA-MM/` (Chrome + Playwright).
    Le script signale tout texte qui déborde sur le pied de page : corriger avant d'envoyer.
 3. Regarder chaque PNG avant l'envoi.

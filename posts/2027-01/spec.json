@@ -1,8 +1,8 @@
 [
   {
-    "id": "2027-01-a-pc-lent",
+    "id": "2027-01-a-pc-lent-fonce",
     "mise_en_page": "liste",
-    "theme": "clair",
+    "theme": "fonce",
     "tag": "PC lent",
     "titre": "3 signes que votre PC a besoin d'un bon nettoyage",
     "points": [
@@ -13,7 +13,7 @@
     "note": "Nouvelle année, PC remis à neuf : je m'en occupe chez vous."
   },
   {
-    "id": "2027-01-b-transfert",
+    "id": "2027-01-b-transfert-clair",
     "mise_en_page": "etapes",
     "theme": "clair",
     "tag": "Transfert",
@@ -27,12 +27,12 @@
     ]
   },
   {
-    "id": "2027-01-c-soldes",
+    "id": "2027-01-c-soldes-fonce",
     "mise_en_page": "eviter_faire",
-    "theme": "clair",
-    "tag": "Astuce sécurité",
-    "numero": "N°16",
+    "theme": "fonce",
+    "tag": "Attention",
     "titre": "Une promo de soldes trop belle pour être vraie ?",
+    "haut_colonnes": 520,
     "eviter": "Payer par virement ou carte cadeau sur un site que vous ne connaissez pas.",
     "faire": "Taper vous-même l'adresse du site officiel et lire les avis sur le vendeur."
   }

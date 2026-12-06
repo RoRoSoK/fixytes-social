@@ -38,9 +38,9 @@ def e(text):
 def theme(t):
     if t == "fonce":
         return dict(bg=PRUNE, titre=CREME, texte=LIN, accent=SABLE, tag_bg=SABLE, tag_fg=PRUNE,
-                    logo="logo-fond-fonce.png", pied=CREME, pied2=LIN, boite=CREME, boite_txt=PRUNE)
+                    logo="logo-fond-fonce.png", pied=CREME, pied2=LIN, boite=CREME, boite_txt=PRUNE, boite_acc=PRUNE)
     return dict(bg=CREME, titre=PRUNE, texte=DOUX, accent=SABLE, tag_bg=PRUNE, tag_fg=SABLE,
-                logo="logo-fond-clair.png", pied=PRUNE, pied2=DOUX, boite=PRUNE, boite_txt=CREME)
+                logo="logo-fond-clair.png", pied=PRUNE, pied2=DOUX, boite=PRUNE, boite_txt=CREME, boite_acc=SABLE)
 
 
 def cadre(th, w, h):
@@ -85,7 +85,7 @@ def etapes(v, th, h):
     """Titre + 3 à 4 étapes numérotées dans des carrés prune."""
     items = "".join(
         f'<div style="display:flex;gap:30px;align-items:center"><div style="flex-shrink:0;width:96px;height:96px;'
-        f'background:{th["boite"]};color:{SABLE};display:flex;align-items:center;justify-content:center;'
+        f'background:{th["boite"]};color:{th["boite_acc"]};display:flex;align-items:center;justify-content:center;'
         f'font-size:54px;font-weight:800;font-style:italic">{i}</div>'
         f'<div style="font-size:36px;line-height:1.3;font-weight:500;color:{th["titre"]}">{e(t)}</div></div>'
         for i, t in enumerate(v["etapes"], 1))
@@ -106,7 +106,7 @@ def eviter_faire(v, th, h):
             f'<div style="display:flex;align-items:center;gap:12px;color:{th["titre"]};font-size:28px;font-weight:800;letter-spacing:2px">{croix}À ÉVITER</div>'
             f'<div style="font-size:31px;line-height:1.35;color:{th["texte"]}">{e(v["eviter"])}</div></div>'
             f'<div style="background:{th["boite"]};padding:30px;display:flex;flex-direction:column;gap:16px">'
-            f'<div style="display:flex;align-items:center;gap:12px;color:{SABLE};font-size:28px;font-weight:800;letter-spacing:2px">{coche}LE BON RÉFLEXE</div>'
+            f'<div style="display:flex;align-items:center;gap:12px;color:{th["boite_acc"]};font-size:28px;font-weight:800;letter-spacing:2px">{coche}LE BON RÉFLEXE</div>'
             f'<div style="font-size:31px;line-height:1.35;color:{th["boite_txt"]}">{e(v["faire"])}</div></div></div>')
 
 
@@ -154,7 +154,20 @@ def citation(v, th, h):
             f'<p style="margin:0;font-size:34px;line-height:1.4;color:{DOUX}">{e(v.get("texte"))}</p></div></div>')
 
 
-MISES_EN_PAGE = dict(astuce=astuce, etapes=etapes, eviter_faire=eviter_faire, liste=liste,
+def bon(v, th, h):
+    """Offre ou bon cadeau : carte découpée avec montant à droite."""
+    return (f'<div style="position:absolute;left:80px;top:220px;width:860px">'
+            f'<div style="font-size:{v.get("taille_titre", 60)}px;font-weight:800;font-style:italic;color:{th["titre"]};line-height:1.05">{e(v["titre"])}</div>{barre()}</div>'
+            f'<div style="position:absolute;left:80px;top:{v.get("haut_carte", 450)}px;width:920px;height:500px;background:{th["boite"]};display:flex">'
+            f'<div style="flex:1;padding:50px;display:flex;flex-direction:column;justify-content:space-between">'
+            f'<div style="font-size:30px;letter-spacing:6px;font-weight:700;color:{th["boite_acc"]}">{e(v.get("etiquette", "BON CADEAU")).upper()}</div>'
+            f'<div style="font-size:52px;font-weight:800;font-style:italic;color:{th["boite_txt"]};line-height:1.1">{e(v["offre"])}</div>'
+            f'<div style="font-size:26px;color:{th["boite_txt"]}">{e(v.get("validite"))}</div></div>'
+            f'<div style="width:280px;border-left:4px dashed {th["bg"]};background:{SABLE};display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;color:{PRUNE}">'
+            f'<div style="font-size:96px;font-weight:800">{e(v["montant"])}</div><div style="font-size:30px;font-weight:700">{e(v.get("sous_montant", "OFFERT"))}</div></div></div>')
+
+
+MISES_EN_PAGE = dict(bon=bon, astuce=astuce, etapes=etapes, eviter_faire=eviter_faire, liste=liste,
                      chiffre=chiffre, vrai_faux=vrai_faux, citation=citation)
 
 

@@ -1,0 +1,28 @@
+[
+  {
+    "id": "2026-12-08-bon-cadeau-fonce",
+    "mise_en_page": "bon",
+    "theme": "fonce",
+    "tag": "Idée cadeau",
+    "titre": "Offrez un coup de main informatique",
+    "offre": "Pour toute intervention à domicile",
+    "montant": "5 €",
+    "sous_montant": "OFFERTS",
+    "validite": "Valable jusqu'au 31/12/2026 · fixytes.fr"
+  },
+  {
+    "id": "2026-12-17-controle-parental-fonce",
+    "mise_en_page": "liste",
+    "theme": "fonce",
+    "tag": "Contrôle parental",
+    "titre": "Un premier écran sous le sapin ? Réglez-le avant de l'offrir",
+    "taille_titre": 58,
+    "haut_liste": 590,
+    "points": [
+      "Temps d'écran et horaires",
+      "Applis et contenus selon l'âge",
+      "Achats intégrés bloqués"
+    ],
+    "note": "Et je vous montre comment l'ajuster vous-même."
+  }
+]
