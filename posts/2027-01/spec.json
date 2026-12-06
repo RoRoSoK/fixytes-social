@@ -1,0 +1,39 @@
+[
+  {
+    "id": "2027-01-a-pc-lent",
+    "mise_en_page": "liste",
+    "theme": "clair",
+    "tag": "PC lent",
+    "titre": "3 signes que votre PC a besoin d'un bon nettoyage",
+    "points": [
+      "Il met plusieurs minutes à démarrer.",
+      "Le ventilateur souffle fort pour un rien.",
+      "Des pubs ou des fenêtres s'ouvrent toutes seules."
+    ],
+    "note": "Nouvelle année, PC remis à neuf : je m'en occupe chez vous."
+  },
+  {
+    "id": "2027-01-b-transfert",
+    "mise_en_page": "etapes",
+    "theme": "clair",
+    "tag": "Transfert",
+    "titre": "Nouveau téléphone ? Récupérez tout sans rien perdre",
+    "taille_titre": 58,
+    "haut_liste": 560,
+    "etapes": [
+      "Sauvegardez photos et contacts de l'ancien.",
+      "Connectez le nouveau au même compte Google ou Apple.",
+      "Vérifiez que tout est là avant d'effacer l'ancien."
+    ]
+  },
+  {
+    "id": "2027-01-c-soldes",
+    "mise_en_page": "eviter_faire",
+    "theme": "clair",
+    "tag": "Astuce sécurité",
+    "numero": "N°16",
+    "titre": "Une promo de soldes trop belle pour être vraie ?",
+    "eviter": "Payer par virement ou carte cadeau sur un site que vous ne connaissez pas.",
+    "faire": "Taper vous-même l'adresse du site officiel et lire les avis sur le vendeur."
+  }
+]
