@@ -21,9 +21,33 @@ sert d'hébergement d'images pour Buffer. Il est indépendant du site fixytes.fr
 - **Trouver soi-même les sujets** : vrai/faux, astuces, urgences/alertes, attention, coup de pouce,
   « ce qu'il ne faut pas oublier », PC lent, transfert de données, imprimante, impôts/ameli/banque/
   France Travail, contrôle parental, Wi-Fi/box, mots de passe, sauvegarde, objets connectés…
-  Coller à la saison (voir les idées Buffer « [Mois] … » et la saisonnalité Google Trends :
-  impôts mi-mars → début juin, imprimante septembre, PC lent janvier-février et automne,
-  transfert fin août et après Noël, arnaques toute l'année).
+  **Caler chaque quinzaine sur le calendrier saisonnier ci-dessous** (obligatoire), puis compléter
+  avec les idées Buffer « [Mois] … ».
+
+## Calendrier saisonnier (Google Trends, France, 5 ans ; indice 100 = moyenne)
+| Sujet | Pic | Creux | Période à privilégier |
+|---|---|---|---|
+| Démarches admin / impôts | avril 361, mai 453 | juillet → février | mi-mars → début juin |
+| Imprimante | sept. 147, oct. 133, févr. 131 | mai, mars, déc. | rentrée de septembre, puis février |
+| PC lent | févr. 117, oct.-déc. ~106 | mai-juillet 85 | janvier-février, puis automne |
+| Transfert de données / photos | août 116, déc. 108 | mars-avril | fin août et après Noël (+ septembre, nouveaux téléphones) |
+| Arnaques SMS / téléphone | janv.-févr. et juil.-août ~110 | mai 88 | toute l'année (sujet de fond) |
+
+| Mois | Sujets prioritaires |
+|---|---|
+| Janvier | PC lent, transfert vers le téléphone de Noël, arnaques des soldes |
+| Février | PC lent (pic), imprimante, sécurité des comptes |
+| Mars | mots de passe ; dès mi-mars : préparer l'accès impots.gouv / FranceConnect |
+| Avril | déclaration d'impôts en ligne (pic), faux mails « remboursement » |
+| Mai | impôts dernière ligne droite (pic absolu), démarches sur smartphone, ameli |
+| Juin | arnaques aux locations de vacances, sauvegarde avant de partir |
+| Juillet | arnaques colis/vacances, mises à jour, écrans des enfants en vacances |
+| Août | photos de vacances (pic transfert), téléphone plein, PC de la rentrée |
+| Septembre | imprimante (pic), premier téléphone au collège, nouveau smartphone |
+| Octobre | imprimante, PC lent avant l'hiver, boîte mail |
+| Novembre | Black Friday / faux sites, PC lent, offre de Noël (à faire valider par Romain) |
+| Décembre | contrôle parental, cadeaux connectés, avant de donner l'ancien téléphone |
+
 - **Chaque nouveau visuel est ajouté à l'artefact** « Fixytes — Templates Instagram & Facebook »
   (https://claude.ai/artifact/NYidgFgFVdNjTRF7PiyAVp) : une planche par visuel, dans une section
   « Publications AAAA-MM ». Si l'outil Artifact n'est pas disponible, le signaler à Romain.
