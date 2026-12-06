@@ -81,7 +81,9 @@ Ne jamais renseigner `numero` (règle : pas de N° sur les astuces).
    `https://raw.githubusercontent.com/RoRoSoK/fixytes-social/main/posts/AAAA-MM/<id>.png`.
    Vérifier avec curl (200, image/png).
 5. Planches pour l'artefact : `python3 kit/render.py --planches posts/AAAA-MM/spec.json <dossier>/project/`
-   puis publier ces `.dc.html` dans l'artefact (publish_files, mode patch) avec `project/canvas.json`
+   puis publier ces `.dc.html` dans l'artefact avec `project/canvas.json`. Dans une tâche programmée,
+   l'outil disponible est l'outil intégré « Artifact » (actions read / publish, slug
+   ae7da026-266f-4694-97dc-2ef1f97b2d5b) ; ailleurs, mcp__claude-artifacts__ (publish_files, mode patch). Toujours
    relu juste avant et complété : une nouvelle rangée sous la dernière, titre de section
    « Publications Buffer — <mois> », 1080×1350, 80 px entre planches.
 6. Créer les brouillons Buffer (Instagram + page Facebook) avec ces URLs. Ne jamais programmer
