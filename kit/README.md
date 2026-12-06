@@ -48,7 +48,7 @@ Varier les mises en page et alterner clair/foncé d'un post à l'autre.
 Ne jamais renseigner `numero` (règle : pas de N° sur les astuces).
 
 ## Procédure (deux fois par mois)
-1. `posts/AAAA-MM/spec.json` : un visuel par publication (ids uniques, ne jamais réutiliser un nom de fichier
+1. `posts/AAAA-MM/spec.json` : un visuel par publication (ids uniques terminés par `-fonce` ou `-clair` selon le thème, ne jamais réutiliser un nom de fichier
    déjà publié : Buffer et les navigateurs gardent l'ancienne image en cache).
 2. `python3 kit/render.py posts/AAAA-MM/spec.json posts/AAAA-MM/` (Chrome + Playwright).
    Le script signale tout texte qui déborde sur le pied de page : corriger avant d'envoyer.
@@ -56,5 +56,9 @@ Ne jamais renseigner `numero` (règle : pas de N° sur les astuces).
 4. `git add posts/AAAA-MM && git commit && git push` sur `main`. URL publique :
    `https://raw.githubusercontent.com/RoRoSoK/fixytes-social/main/posts/AAAA-MM/<id>.png`.
    Vérifier avec curl (200, image/png).
-5. Créer les brouillons Buffer (Instagram + page Facebook) avec ces URLs. Ne jamais programmer
+5. Planches pour l'artefact : `python3 kit/render.py --planches posts/AAAA-MM/spec.json <dossier>/project/`
+   puis publier ces `.dc.html` dans l'artefact (publish_files, mode patch) avec `project/canvas.json`
+   relu juste avant et complété : une nouvelle rangée sous la dernière, titre de section
+   « Publications Buffer — <mois> », 1080×1350, 80 px entre planches.
+6. Créer les brouillons Buffer (Instagram + page Facebook) avec ces URLs. Ne jamais programmer
    ni publier : Romain valide lui-même.

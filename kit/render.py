@@ -182,7 +182,38 @@ def page(v):
                   f'{cadre(th, w, h)}{tag(th, v["tag"])}{corps}{pied(th, h)}</div></body></html>')
 
 
+# Logos déjà présents dans l'artefact de templates (/_blob/<id>)
+ARTEFACT_LOGOS = {"logo-fond-clair.png": "/_blob/b90d0a51c35e4f71f906a8e04726bf8e",
+                  "logo-fond-fonce.png": "/_blob/3b6e1b83e9d2f800a9b77a72b6ad6a58"}
+GOOGLE_FONTS = ("https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,400;0,500;0,700;0,800;"
+                "1,700;1,800&amp;display=swap")
+
+
+def planche(v):
+    """Version « planche » du visuel pour l'artefact Design (fichier .dc.html)."""
+    w, h, doc = page(v)
+    corps = doc.split("<body>", 1)[1].rsplit("</body>", 1)[0]
+    for nom, blob in ARTEFACT_LOGOS.items():
+        corps = corps.replace((ASSETS / nom).as_uri(), blob)
+    titre = html.escape(v["id"])
+    return w, h, (f'<!doctype html>\n<html lang="fr">\n<head>\n<meta charset="utf-8">\n<title>{titre}</title>\n'
+                  f'<script src="./support.js"></script>\n</head>\n<body>\n<x-dc>\n<helmet>\n'
+                  f'<link rel="stylesheet" href="{GOOGLE_FONTS}">\n<style>\nbody{{margin:0}}\n'
+                  f'a{{color:#5A4B50}}a:hover{{color:#3E3337}}\n</style>\n</helmet>\n{corps}\n</x-dc>\n'
+                  f'<script type="text/x-dc" data-dc-script data-props=\'{{"$preview":{{"width":{w},"height":{h}}}}}\'>\n'
+                  f'class Component extends DCLogic {{\nrenderVals() {{ return {{}}; }}\n}}\n</script>\n</body>\n</html>\n')
+
+
 def main():
+    if sys.argv[1] == "--planches":
+        # python3 kit/render.py --planches spec.json dossier/ : écrit les .dc.html pour l'artefact
+        spec = json.loads(Path(sys.argv[2]).read_text(encoding="utf-8"))
+        out = Path(sys.argv[3]).resolve(); out.mkdir(parents=True, exist_ok=True)
+        for v in spec:
+            nom = "Pub-" + v["id"] + ".dc.html"
+            (out / nom).write_text(planche(v)[2], encoding="utf-8")
+            print(nom)
+        return
     from playwright.sync_api import sync_playwright
     spec = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))
     out = Path(sys.argv[2]).resolve()
