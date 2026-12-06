@@ -1,0 +1,20 @@
+Test d'accès à l'artefact « Fixytes — Templates Instagram & Facebook »
+Date : 2026-12-06 23:47 (heure de Paris) / 22:47 UTC
+Exécution : tâche programmée (cloud)
+
+ACCES ARTEFACT : OUI
+
+Outils mcp__claude-artifacts__* trouvés par ToolSearch : AUCUN
+  (requêtes « claude-artifacts get_artifact », « list_files publish_files », « +claude-artifacts »)
+  => get_artifact n'existe pas dans cette session.
+
+Mais l'outil intégré « Artifact » est disponible (actions read / list / publish),
+ainsi que ArtifactComments et ArtifactData.
+
+Lecture seule via Artifact (action read), slug ae7da026-266f-4694-97dc-2ef1f97b2d5b :
+  - Titre : Fixytes — Templates Instagram & Facebook
+  - Version : 1796595978-e93e
+  - Type : Design (canvas), propriétaire : vous, privé
+  - 112 fichiers publiés, 47 planches dans project/canvas.json
+  - Dernière section : « Publications Buffer — déc. 2026 / janv. 2027 »
+Aucune modification de l'artefact.
