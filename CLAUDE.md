@@ -15,8 +15,17 @@ sert d'hébergement d'images pour Buffer. Il est indépendant du site fixytes.fr
 ## Règles de Romain (obligatoires)
 - **Jamais de photo perso ni de photo client** dans les publications : uniquement des visuels créés ici.
   Les vraies photos, sondages et interactions sont réservés aux stories, que Romain gère lui-même.
-- **Alterner fond foncé et fond clair** d'une publication à l'autre, dans l'ordre de publication réel
-  (regarder la dernière publication programmée dans Buffer pour savoir par quel fond commencer).
+- **Alterner fond foncé et fond clair** d'une publication à l'autre, dans l'ordre de publication réel.
+  **Raisonner créneau par créneau, par date** (cette règle prime sur « commencer par le thème opposé au
+  dernier post programmé ») : un post peut déjà être calé au milieu de la période à remplir.
+  1. Lister tous les créneaux par date, du prochain post programmé à la fin de la période, créneaux vides compris.
+  2. Noter le thème (foncé/clair) des posts déjà programmés, puis placer les brouillons en attente
+     dans les premiers créneaux vides (c'est là que la file Buffer les mettra).
+  3. Donner à chaque créneau restant le thème opposé à ses voisins, celui d'avant **et** celui d'après.
+     Créer les brouillons dans l'ordre des dates.
+  4. Si c'est impossible (deux voisins de thèmes différents), ne déplacer aucun post : le signaler à Romain.
+
+  Exemple : 31 déc. foncé et 5 janv. foncé déjà programmés → 3 janv. clair, 7 clair, 10 foncé, 12 clair, 14 foncé.
 - **Pas de numéro (N°…) sur les astuces.**
 - **Trouver soi-même les sujets** : vrai/faux, astuces, urgences/alertes, attention, coup de pouce,
   « ce qu'il ne faut pas oublier », PC lent, transfert de données, imprimante, impôts/ameli/banque/
