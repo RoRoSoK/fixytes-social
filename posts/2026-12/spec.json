@@ -24,5 +24,14 @@
       "Achats intégrés bloqués"
     ],
     "note": "Et je vous montre comment l'ajuster vous-même."
+  },
+  {
+    "id": "2026-12-27-objet-connecte-fonce",
+    "mise_en_page": "vrai_faux",
+    "theme": "fonce",
+    "tag": "Vrai ou faux ?",
+    "idee": "Ma caméra connectée est neuve, donc elle est bien protégée.",
+    "verdict": "FAUX",
+    "reponse": "Avant de l'utiliser, changez le mot de passe d'origine et faites la mise à jour."
   }
 ]
