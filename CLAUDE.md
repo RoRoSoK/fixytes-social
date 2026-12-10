@@ -25,7 +25,7 @@ sert d'hébergement d'images pour Buffer. Il est indépendant du site fixytes.fr
      Créer les brouillons dans l'ordre des dates.
   4. Si c'est impossible (deux voisins de thèmes différents), ne déplacer aucun post : le signaler à Romain.
 
-  Exemple : 31 déc. foncé et 5 janv. foncé déjà programmés → 3 janv. clair, 7 clair, 10 foncé, 12 clair, 14 foncé.
+  Exemple : 3 janv. foncé et 5 janv. clair déjà programmés → 7 foncé, 10 clair, 12 foncé, 14 clair.
 - **Pas de numéro (N°…) sur les astuces.**
 - **Trouver soi-même les sujets** : vrai/faux, astuces, urgences/alertes, attention, coup de pouce,
   « ce qu'il ne faut pas oublier », PC lent, transfert de données, imprimante, impôts/ameli/banque/

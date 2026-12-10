@@ -27,9 +27,9 @@
     ]
   },
   {
-    "id": "2027-01-c-soldes-fonce",
+    "id": "2027-01-05-soldes-clair",
     "mise_en_page": "eviter_faire",
-    "theme": "fonce",
+    "theme": "clair",
     "tag": "Attention",
     "titre": "Une promo de soldes trop belle pour être vraie ?",
     "haut_colonnes": 520,
