@@ -95,5 +95,6 @@ Ne jamais renseigner `numero` (règle : pas de N° sur les astuces).
    ae7da026-266f-4694-97dc-2ef1f97b2d5b) ; ailleurs, mcp__claude-artifacts__ (publish_files, mode patch). Toujours
    relu juste avant et complété : une nouvelle rangée sous la dernière, titre de section
    « Publications Buffer — <mois> », 1080×1350, 80 px entre planches.
-6. Créer les brouillons Buffer sur les 3 canaux (Instagram + page Facebook + fiche Google « Informaticien à domicile, Romain Thielin - FIXYTES ») avec ces images (upload_asset puis id), même créneau (dueAt) sur les 3. Fiche Google : type whats_new, bouton « En savoir plus » vers la page fixytes.fr du sujet, légende sans hashtags ni URL. Ne jamais programmer
-   ni publier : Romain valide lui-même.
+6. Programmer les posts Buffer sur les 3 canaux (Instagram + page Facebook + fiche Google « Informaticien à domicile, Romain Thielin - FIXYTES ») avec ces images (upload_asset puis id), même créneau (dueAt) sur les 3. Fiche Google : type whats_new, bouton « En savoir plus » vers la page fixytes.fr du sujet, légende sans hashtags ni URL. Depuis le 20/12/2026, Romain a demandé
+   que les posts soient programmés directement (mode customScheduled), il regarde après coup. Jamais de
+   publication immédiate. Exception : toute offre ou promotion reste en brouillon, à valider par Romain.
