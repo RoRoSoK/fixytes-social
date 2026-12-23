@@ -35,5 +35,55 @@
     "haut_colonnes": 520,
     "eviter": "Payer par virement ou carte cadeau sur un site que vous ne connaissez pas.",
     "faire": "Taper vous-même l'adresse du site officiel et lire les avis sur le vendeur."
+  },
+  {
+    "id": "2027-01-07-lien-clique-fonce",
+    "mise_en_page": "etapes",
+    "theme": "fonce",
+    "tag": "Urgence",
+    "titre": "Vous avez cliqué sur un lien douteux ? Agissez vite",
+    "taille_titre": 58,
+    "haut_liste": 530,
+    "etapes": [
+      "Carte bancaire donnée ? Appelez votre banque et faites opposition.",
+      "Mot de passe donné ? Changez-le tout de suite, partout où il sert.",
+      "Gardez le message : c'est une preuve pour porter plainte."
+    ]
+  },
+  {
+    "id": "2027-01-10-oublis-transfert-clair",
+    "mise_en_page": "liste",
+    "theme": "clair",
+    "tag": "À ne pas oublier",
+    "titre": "Nouveau téléphone :\n3 choses que l'on oublie souvent",
+    "taille_titre": 62,
+    "haut_liste": 590,
+    "points": [
+      "Sauvegarder ses discussions WhatsApp.",
+      "Réactiver l'application de sa banque.",
+      "Retrouver le mot de passe de sa boîte mail."
+    ],
+    "note": "Gardez l'ancien téléphone tant que tout n'est pas vérifié."
+  },
+  {
+    "id": "2027-01-12-pc-racheter-fonce",
+    "mise_en_page": "vrai_faux",
+    "theme": "fonce",
+    "tag": "Vrai ou faux ?",
+    "idee": "Mon ordinateur est lent, je dois en racheter un.",
+    "verdict": "PAS TOUJOURS",
+    "haut_reponse": 560,
+    "reponse": "Souvent, un disque SSD et un peu de mémoire suffisent à lui redonner un démarrage rapide. Faites-le vérifier avant d'acheter."
+  },
+  {
+    "id": "2027-01-14-wifi-box-clair",
+    "mise_en_page": "eviter_faire",
+    "theme": "clair",
+    "tag": "Wi-Fi",
+    "titre": "Le Wi-Fi passe mal chez vous ? Regardez où est votre box",
+    "haut_colonnes": 580,
+    "eviter": "La poser au sol, dans un meuble fermé, ou près du micro-ondes.",
+    "faire": "La placer en hauteur, bien dégagée, dans une pièce centrale du logement.",
+    "taille_titre": 64
   }
 ]
